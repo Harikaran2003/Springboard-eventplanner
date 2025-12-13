@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2"
+  },
+  "name": "infosys",
+  "version": "1.0.0",
+  "description": "EventMate is a comprehensive event planning application that allows users to browse events, make bookings, and submit enquiries. Administrators can manage events, packages, services, and receive notifications when users make bookings.",
+  "main": "test-ai.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harikaran2003/event-planner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Harikaran2003/event-planner/issues"
+  },
+  "homepage": "https://github.com/Harikaran2003/event-planner#readme"
+}
